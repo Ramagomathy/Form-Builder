@@ -1,0 +1,264 @@
+/* Form Entry Card */
+.form-entry-card {
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+.form-entry-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: #d4d4d4;
+}
+
+/* Header Section */
+.form-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px 24px 16px 24px;
+}
+
+.form-card-title {
+    font-size: 19px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin: 0;
+    line-height: 1.3;
+    flex: 1;
+    word-break: break-word;
+    letter-spacing: -0.01em;
+}
+
+.form-card-stats {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-evenly;
+    gap: 0;
+    padding: 24px 16px;
+}
+
+.stat-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 0 12px;
+}
+
+.stat-number {
+    font-size: 30px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: -0.02em;
+}
+
+.stat-number.page-type-number {
+    font-size: 18px;
+    font-weight: 600;
+    flex-direction: column;
+    gap: 4px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+}
+
+.page-type-line {
+    display: block;
+    text-align: center;
+}
+
+.stat-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #717171;
+    text-align: center;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.stat-divider {
+    width: 1px;
+    background: #e0e0e0;
+    align-self: stretch;
+    margin: 8px 0;
+}
+
+.form-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 24px;
+    background: #edebff;
+    margin-top: auto;
+}
+
+.footer-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #4a4a4a;
+    font-weight: 500;
+}
+
+.footer-item span {
+    line-height: 1.2;
+}
+
+/* Dark Mode Support */
+.dark .form-entry-card {
+    background: #1e1e1e;
+    border-color: #3a3a3a;
+}
+
+.dark .form-entry-card:hover {
+    border-color: #4a4a4a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.dark .form-card-title {
+    color: #e8e8e8;
+}
+
+.dark .form-card-stats {
+    background: #2a2a2a;
+}
+
+.dark .stat-number {
+    color: #e8e8e8;
+}
+
+.dark .stat-label {
+    color: #9e9e9e;
+}
+
+.dark .stat-divider {
+    background: #404040;
+}
+
+.dark .form-card-footer {
+    background: #2d2c42;
+}
+
+.dark .footer-item {
+    color: #b8b8b8;
+}
+
+.dark .favorite-btn {
+    color: #757575;
+}
+
+.dark .favorite-btn:hover {
+    background: rgba(255, 193, 7, 0.15);
+    color: #ffb300;
+}
+
+.dark .favorite-btn.active {
+    color: #ffb300;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .form-card-header {
+        padding: 18px 20px 14px 20px;
+    }
+
+    .form-card-title {
+        font-size: 20px;
+    }
+
+    .stat-number {
+        font-size: 36px;
+    }
+
+    .stat-number.page-type-number {
+        font-size: 16px;
+    }
+
+    .stat-label {
+        font-size: 13px;
+    }
+
+    .form-card-stats {
+        padding: 20px 12px;
+    }
+
+    .stat-item {
+        padding: 0 8px;
+    }
+
+    .form-card-footer {
+        padding: 14px 20px;
+        gap: 12px;
+    }
+
+    .footer-item {
+        font-size: 13px;
+    }
+
+    .form-entry-card:hover {
+        transform: translateY(-1px);
+    }
+}
+
+@media (max-width: 480px) {
+    .form-card-header {
+        padding: 16px 18px 12px 18px;
+    }
+
+    .form-card-title {
+        font-size: 18px;
+    }
+
+    .stat-number {
+        font-size: 32px;
+    }
+
+    .stat-number.page-type-number {
+        font-size: 14px;
+        gap: 2px;
+    }
+
+    .stat-label {
+        font-size: 12px;
+    }
+
+    .form-card-stats {
+        padding: 18px 8px;
+    }
+
+    .stat-item {
+        padding: 0 6px;
+        gap: 8px;
+    }
+
+    .form-card-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 18px;
+        gap: 8px;
+    }
+
+    .footer-item {
+        font-size: 12px;
+        gap: 8px;
+    }
+}

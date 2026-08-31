@@ -1,0 +1,115 @@
+{
+    "pages": [
+      {
+        "id": "page-1",
+        "title": "Page 1",
+        "components": [
+          {
+            "id": "title-1762810408570",
+            "label": "Customer Satisfaction Survey",
+            "value": "title"
+          },
+          {
+            "id": "button-1762810408572",
+            "label": "Next",
+            "value": "button",
+            "buttonType": "primary"
+          },
+          {
+            "id": "email-1762810408574",
+            "label": "Email",
+            "value": "email",
+            "required": true
+          },
+          {
+            "id": "number-1762814811406",
+            "label": "Age",
+            "value": "number",
+            "required": true
+          },
+          {
+            "id": "group-1762814766994",
+            "label": "Group",
+            "value": "group",
+            "children": [
+              {
+                "id": "description-1762810408571",
+                "label": "Help us improve our services by completing this short survey.",
+                "value": "description"
+              },
+              {
+                "id": "text-input-1762810408573",
+                "label": "Your Name",
+                "value": "text-input",
+                "required": true
+              }
+            ],
+            "condition": {
+              "fieldId": "number-1762814811406",
+              "operator": "greaterThanOrEqual",
+              "value": "18"
+            }
+          }
+        ]
+      },
+      {
+        "id": "page-1762811434634",
+        "title": "Page 2",
+        "components": [
+          {
+            "id": "title-1762811445456",
+            "label": "Product Experience",
+            "value": "title"
+          },
+          {
+            "id": "text-input-1762811446894",
+            "label": "Which product did you purchase?",
+            "value": "text-input",
+            "required": true
+          },
+          {
+            "id": "textarea-1762811446895",
+            "label": "How would you rate your experience? (1-10)",
+            "value": "textarea",
+            "required": true
+          },
+          {
+            "id": "button-1762811435952",
+            "label": "Next",
+            "value": "button",
+            "buttonType": "primary"
+          }
+        ]
+      },
+      {
+        "id": "page-1762811448399",
+        "title": "Page 3",
+        "components": [
+          {
+            "id": "title-1762811449350",
+            "label": "Additional Feedback",
+            "value": "title"
+          },
+          {
+            "id": "textarea-1762811449352",
+            "label": "Any additional comments or suggestions?",
+            "value": "textarea"
+          },
+          {
+            "id": "checkbox-1762811450061",
+            "label": "I would recommend this to others",
+            "value": "checkbox"
+          },
+          {
+            "id": "button-1762811451039",
+            "label": "Submit Survey",
+            "value": "button",
+            "buttonType": "primary"
+          }
+        ]
+      }
+    ],
+      "environments": [
+        "blt741f7bb5b0c89840"
+      ]
+  }

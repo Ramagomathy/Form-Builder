@@ -1,0 +1,60 @@
+.left-sidebar {
+  padding: 1.25rem;
+  background-color: var(--sidebar);
+  border-right: 1px solid var(--border);
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.left-sidebar-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  color: var(--sidebar-foreground);
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0.625rem;
+  font-family: var(--font-family);
+}
+
+.left-sidebar-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.left-sidebar-pages {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.add-page-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--accent);
+  border: 2px dashed var(--primary);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.add-page-button:hover {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-style: solid;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(108, 92, 231, 0.3);
+}
+
+.add-page-icon {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1;
+}
+

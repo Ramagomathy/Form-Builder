@@ -1,0 +1,45 @@
+.draggable-component-item {
+  padding: 0.875rem 1rem;
+  background-color: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 0.5rem;
+  cursor: grab;
+  user-select: none;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.draggable-component-item:hover {
+  background-color: var(--accent);
+  border-color: var(--primary);
+  transform: translateX(0.25rem);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+  .draggable-component-item-icon svg path {
+    fill: var(--primary);
+  }
+}
+
+.draggable-component-item:active {
+  cursor: grabbing;
+}
+
+.draggable-component-item-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--card-foreground);
+  margin-bottom: 0.25rem;
+}
+
+.draggable-component-item:hover .draggable-component-item-label {
+  color: var(--primary);
+}
+
+.draggable-component-item-description {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  line-height: 1.3;
+}

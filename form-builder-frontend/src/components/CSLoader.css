@@ -1,0 +1,26 @@
+.cs-loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.cs-loader-full-height {
+  min-height: 400px;
+}
+
+.cs-loader-image {
+  display: block;
+  object-fit: contain;
+}
+
+.cs-loader-message {
+  font-family: var(--font-family);
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  margin: 0;
+  text-align: center;
+}
+

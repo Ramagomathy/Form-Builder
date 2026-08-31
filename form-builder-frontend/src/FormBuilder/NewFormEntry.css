@@ -1,0 +1,188 @@
+.new-form-entry-container {
+  min-width: 500px;
+}
+
+.new-form-entry-container .ModalBody {
+  padding: 24px 32px;
+}
+
+.new-form-entry-container .ModalFooter {
+  padding: 16px 32px;
+  border-top: 1px solid var(--color-border, #e5e7eb);
+}
+
+.form-field-group {
+  margin-bottom: 28px;
+}
+
+.form-field-group:last-child {
+  margin-bottom: 0;
+}
+
+/* Field Label Styling */
+.new-form-entry-container .FieldLabel,
+.form-field-group > label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-foreground, #2d3748);
+  margin-bottom: 12px;
+  display: block;
+  letter-spacing: 0.01em;
+  font-family: inherit;
+}
+
+.new-form-entry-container .FieldLabel span {
+  margin-left: 4px;
+}
+
+/* Radio Group */
+.radio-group {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.radio-group > div {
+  margin-bottom: 0;
+  flex: 1;
+  min-width: 180px;
+}
+
+.radio-group .Radio {
+  padding: 16px 20px;
+  border-radius: 8px;
+  background-color: var(--color-card, #ffffff);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  /* display: flex;
+  align-items: center; */
+  height: 100%;
+}
+
+.radio-group .Radio:hover {
+  border-color: var(--color-primary, #6c5ce7);
+  background-color: var(--color-secondary, #f8f9fc);
+}
+
+.radio-group .Radio input[type="radio"]:checked ~ * {
+  font-weight: 400;
+}
+
+/* Input and Textarea Styling */
+.new-form-entry-container input[type="text"],
+.new-form-entry-container textarea {
+  width: 100%;
+  font-size: 14px;
+  padding: 10px 14px;
+  border: 1px solid var(--color-border, #e5e7eb);
+  border-radius: 6px;
+  background-color: var(--color-input-background, #ffffff);
+  color: var(--color-foreground, #2d3748);
+  transition: all 0.2s ease;
+}
+
+.new-form-entry-container input[type="text"]:focus,
+.new-form-entry-container textarea:focus {
+  outline: none;
+  border-color: var(--color-primary, #6c5ce7);
+  box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.1);
+}
+
+.new-form-entry-container input[type="text"]::placeholder,
+.new-form-entry-container textarea::placeholder {
+  color: var(--color-muted-foreground, #9ca3af);
+}
+
+.new-form-entry-container textarea {
+  resize: vertical;
+  line-height: 1.6;
+  font-family: inherit;
+}
+
+/* Button Group */
+.new-form-entry-container .ButtonGroup {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.new-form-entry-container .ButtonGroup button {
+  min-width: 100px;
+  padding: 10px 24px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Dark mode support */
+.dark .new-form-entry-container {
+  color: var(--color-foreground);
+}
+
+.dark .new-form-entry-container .FieldLabel,
+.dark .form-field-group > label {
+  color: var(--color-foreground);
+}
+
+.dark .new-form-entry-container .ModalFooter {
+  border-top-color: var(--color-border);
+}
+
+.dark .radio-group .Radio {
+  background-color: var(--color-card);
+  border-color: var(--color-border);
+}
+
+.dark .radio-group .Radio:hover {
+  background-color: var(--color-secondary);
+}
+
+.dark .new-form-entry-container input[type="text"],
+.dark .new-form-entry-container textarea {
+  background-color: var(--color-input-background);
+  border-color: var(--color-border);
+  color: var(--color-foreground);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .new-form-entry-container {
+    min-width: 100%;
+  }
+
+  .new-form-entry-container .ModalBody {
+    padding: 20px 24px;
+  }
+
+  .new-form-entry-container .ModalFooter {
+    padding: 16px 24px;
+  }
+
+  .form-field-group {
+    margin-bottom: 24px;
+  }
+
+  .radio-group {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .radio-group > div {
+    min-width: 100%;
+  }
+
+  .new-form-entry-container .ButtonGroup {
+    flex-direction: column-reverse;
+  }
+
+  .new-form-entry-container .ButtonGroup button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .new-form-entry-container .ModalBody {
+    padding: 16px 20px;
+  }
+}

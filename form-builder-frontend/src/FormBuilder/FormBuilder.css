@@ -1,0 +1,86 @@
+.form-builder {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* PageLayout overrides for form builder layout */
+.form-layout {
+  flex: 1;
+  overflow: hidden;
+
+  .PageLayout__content {
+    margin-top: 0;
+    position: relative;
+
+    .PageLayout__leftSidebar {
+      position: absolute;
+      top: 0;
+    }
+
+    .PageLayout__rightSidebar {
+      position: absolute;
+      top: 0;
+      right: 0;
+    }
+  }
+}
+
+.form-layout .PageLayout__leftSidebar {
+  width: 30%;
+  height: 100%;
+  left: 0;
+  background-color: var(--sidebar);
+}
+
+.form-layout .PageLayout__rightSidebar {
+  width: 30%;
+  height: 100%;
+  padding: 0;
+  background-color: var(--sidebar);
+  overflow: scroll;
+  height: calc(100vh - 13rem) !important;
+}
+
+.form-layout .PageLayout__content {
+  background-color: var(--background);
+
+  .PageLayout__leftSidebar {
+    overflow: scroll;
+    height: calc(100vh - 13rem) !important;
+  }
+}
+
+.form-builder.form-builder-single .PageLayout__content .PageLayout__rightSidebar {
+  height: calc(100vh - 14rem) !important;
+} 
+
+.form-builder.form-builder-single .PageLayout__content .PageLayout__leftSidebar {
+  height: calc(100vh - 14rem) !important;
+}
+
+.form-builder.form-builder-single .PageLayout__content .PageLayout__body {
+  height: calc(100vh - 14rem) !important;
+}
+
+.form-layout .PageLayout__content .PageLayout__body {
+  margin-left: 30%;
+  width: 40%;
+  height: calc(100vh - 13rem) !important;
+
+  .PageLayout__body__container {
+    padding: 30px;
+    height: 100%;
+
+    .main-canvas {
+      height: 100%;
+
+      .main-canvas-components {
+        height: 100%;
+        overflow-y: auto;
+      }
+    }
+  }
+}

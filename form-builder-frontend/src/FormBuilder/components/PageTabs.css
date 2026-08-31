@@ -1,0 +1,173 @@
+.page-tabs-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 100%;
+  background-color: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Save button only mode (for single-page forms) */
+.page-tabs-container.save-only {
+  justify-content: flex-end;
+  padding: 0.5rem 0;
+}
+
+.page-tabs {
+  display: flex;
+  gap: 0.5rem;
+  padding: 1rem 0 0 1.5rem;
+  overflow-x: auto;
+  max-width: 29%; /* Allow more space for tabs */
+  flex: 1;
+}
+
+.page-tabs-save {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem 0.5rem;
+  flex-shrink: 0;
+}
+
+.page-tabs-save-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--foreground);
+  white-space: nowrap;
+}
+
+.page-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-bottom: none;
+  border-radius: 0.5rem 0.5rem 0 0;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  min-width: fit-content;
+  max-width: 180px;
+  user-select: none;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* Compact mode - show only page numbers like favicons */
+.page-tabs.compact .page-tab {
+  min-width: 50px;
+  max-width: 50px;
+  padding: 0.625rem;
+  justify-content: center;
+  transition: all 0.2s ease-in-out;
+}
+
+.page-tabs.compact .page-tab .page-tab-number {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+/* Expand tab slightly on hover in compact mode to show delete button */
+.page-tabs.compact .page-tab:hover {
+  max-width: 80px;
+  gap: 0.25rem;
+}
+
+.page-tab:hover {
+  background-color: var(--accent);
+  border-color: var(--primary);
+}
+
+.page-tab.active {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-color: var(--primary);
+  box-shadow: 0 2px 4px rgba(108, 92, 231, 0.2);
+}
+
+.page-tab-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 120px;
+}
+
+.page-tab.active .page-tab-title {
+  color: var(--primary-foreground);
+}
+
+.page-tab-number {
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-tab-delete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--muted-foreground);
+  transition: all 0.2s ease-in-out;
+  flex-shrink: 0;
+}
+
+/* Hide delete button in compact mode by default */
+.page-tabs.compact .page-tab-delete {
+  opacity: 0;
+  pointer-events: none;
+  width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Show delete button on hover in compact mode */
+.page-tabs.compact .page-tab:hover .page-tab-delete {
+  opacity: 1;
+  pointer-events: auto;
+  width: 1.25rem;
+  margin-left: 0.25rem;
+}
+
+.page-tab-delete:hover {
+  background-color: var(--destructive);
+  color: var(--destructive-foreground);
+}
+
+.page-tab.active .page-tab-delete {
+  color: var(--primary-foreground);
+}
+
+.page-tab.active .page-tab-delete:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: var(--primary-foreground);
+}
+
+/* Scrollbar styling */
+.page-tabs::-webkit-scrollbar {
+  height: 0.25rem;
+}
+
+.page-tabs::-webkit-scrollbar-track {
+  background: var(--muted);
+}
+
+.page-tabs::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 0.125rem;
+}
+

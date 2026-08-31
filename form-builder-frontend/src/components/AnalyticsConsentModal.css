@@ -1,0 +1,262 @@
+/* Custom Modal Overlay */
+.custom-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 1rem;
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Custom Modal Container */
+.custom-modal {
+  background-color: var(--background);
+  border-radius: 0.75rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  max-width: 32rem;
+  width: 100%;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.2s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Modal Header */
+.custom-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.custom-modal-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 0;
+  font-family: var(--font-family);
+}
+
+.custom-modal-close {
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--muted-foreground);
+  cursor: pointer;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+}
+
+.custom-modal-close:hover {
+  background-color: var(--accent);
+  color: var(--foreground);
+}
+
+.custom-modal-close svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* Modal Body */
+.custom-modal-body {
+  padding: 1.5rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.analytics-consent-content {
+  text-align: center;
+}
+
+.analytics-consent-icon {
+  width: 4rem;
+  height: 4rem;
+  color: #6366f1;
+  margin: 0 auto 1.5rem;
+  display: block;
+}
+
+.analytics-consent-message {
+  font-size: 1rem;
+  color: var(--foreground);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  text-align: left;
+  font-family: var(--font-family);
+}
+
+.analytics-consent-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 1.5rem 0;
+  text-align: left;
+}
+
+.analytics-consent-list li {
+  padding: 0.5rem 0 0.5rem 2rem;
+  position: relative;
+  color: var(--muted-foreground);
+  font-size: 0.9375rem;
+  font-family: var(--font-family);
+}
+
+.analytics-consent-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0.75rem;
+  color: #6366f1;
+  font-size: 1.25rem;
+}
+
+.analytics-consent-note {
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  font-style: italic;
+  margin-top: 1rem;
+  text-align: left;
+  font-family: var(--font-family);
+}
+
+/* Modal Footer */
+.custom-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.custom-modal-button {
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+  font-family: var(--font-family);
+}
+
+.custom-modal-button.secondary {
+  background-color: transparent;
+  color: var(--foreground);
+  border-color: var(--border);
+}
+
+.custom-modal-button.secondary:hover {
+  background-color: var(--accent);
+}
+
+.custom-modal-button.primary {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 6px -1px rgba(99, 102, 241, 0.3), 0 2px 4px -1px rgba(99, 102, 241, 0.2);
+}
+
+.custom-modal-button.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.4), 0 4px 6px -2px rgba(99, 102, 241, 0.3);
+}
+
+.custom-modal-button.primary:active {
+  transform: translateY(0);
+}
+
+/* Warning Modal Variants */
+.custom-modal.warning {
+  border: 2px solid #f59e0b;
+}
+
+.analytics-consent-icon.warning {
+  color: #f59e0b;
+}
+
+.analytics-warning-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: 9999px;
+  margin: 0 auto 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #f59e0b;
+  font-family: var(--font-family);
+}
+
+.analytics-warning-badge svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.analytics-consent-note.warning {
+  background-color: rgba(245, 158, 11, 0.1);
+  border-left: 4px solid #f59e0b;
+  padding: 0.75rem 1rem;
+  border-radius: 0.375rem;
+  font-style: normal;
+  font-weight: 500;
+  color: #d97706;
+}
+
+.custom-modal-button.warning {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 6px -1px rgba(245, 158, 11, 0.3), 0 2px 4px -1px rgba(245, 158, 11, 0.2);
+}
+
+.custom-modal-button.warning:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(245, 158, 11, 0.4), 0 4px 6px -2px rgba(245, 158, 11, 0.3);
+}
+
+.custom-modal-button.warning:active {
+  transform: translateY(0);
+}
+
+/* Disable Modal Variants */
+.custom-modal.disable {
+  border: 2px solid #ef4444;
+}
+
+.analytics-consent-icon.disable {
+  color: #ef4444;
+}
+
